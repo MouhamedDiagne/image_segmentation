@@ -1,0 +1,36 @@
+# Environnements Python et caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.coverage
+
+# Configuration locale et identifiants
+.env
+.env.*
+!.env.example
+kaggle.json
+.databrickscfg
+
+# Données Cityscapes et téléchargements
+/data/*
+!/data/.gitkeep
+/P8_Cityscapes*/
+/P8_Cityscapes*.zip
+*.crdownload
+
+# Modèles et sorties d’expériences
+/artifacts/*
+!/artifacts/.gitkeep
+mlruns/
+mlartifacts/
+mlflow.db*
+*.keras
+*.h5
+*.pt
+*.pth
+*.ckpt
+*.onnx
