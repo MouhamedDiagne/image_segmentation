@@ -18,3 +18,5 @@ Le périmètre, le benchmark et les livrables sont décrits dans le [document de
 | `artifacts/` | Modèles, figures et résultats exportés localement. |
 
 Les expériences seront exécutées sur Kaggle et suivies avec MLflow sur Databricks. Le fichier `.env.example` liste les paramètres de configuration attendus. Utiliser un fichier `.env` local ou les secrets Kaggle pour les identifiants réels.
+
+Le [guide Kaggle](docs/TRANSFERT_KAGGLE.md) décrit les dépendances, la préparation d’un notebook depuis un commit Git et son envoi sans exécution.

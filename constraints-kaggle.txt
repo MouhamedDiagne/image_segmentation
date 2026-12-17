@@ -1,0 +1,5 @@
+# Versions observees sur Kaggle le 2026-12-17, Python 3.13.16, GPU T4 x2.
+# Ces contraintes ne demandent pas l'installation des frameworks.
+tensorflow==2.21.0
+keras==3.13.2
+torch==2.11.0+cu130

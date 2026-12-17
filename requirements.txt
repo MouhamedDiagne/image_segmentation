@@ -1,0 +1,5 @@
+# Dependances communes utilisees dans les notebooks.
+numpy
+Pillow
+scikit-learn
+matplotlib

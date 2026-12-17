@@ -1,0 +1,3 @@
+# Outil local de transfert. Aucun framework d'entrainement requis.
+# Cette version introduit kaggle kernels push --no-run.
+kaggle==2.2.5

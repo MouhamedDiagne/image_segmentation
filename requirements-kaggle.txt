@@ -1,0 +1,4 @@
+# Installer uniquement dans Kaggle, si des paquets sont manquants.
+-r requirements.txt
+-c constraints-kaggle.txt
+mlflow[databricks]>=3.1,<4
